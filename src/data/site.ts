@@ -5,7 +5,7 @@ export const site = {
 
   // Titre et description (SEO) : dans src/i18n/fr.ts et en.ts (meta), une version par langue.
 
-  domain: "www.celabien-etre.fr",
+  domain: "celabien-etre.fr",
 
   // Ville de rattachement (sans adresse précise : Céline se déplace à domicile).
   city: "Soustons",
