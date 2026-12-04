@@ -6,7 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   // Domaine final : sert aux URL canoniques, au sitemap, au robots.txt et aux images de partage.
   // ⚠️ Doit correspondre au domaine réellement branché sur Netlify.
-  site: 'https://www.cela-bien-etre.com',
+  site: 'https://www.celabien-etre.fr',
   // Adresses toujours terminées par « / » (comme Netlify les sert) : canoniques, hreflang et sitemap identiques
   trailingSlash: 'always',
 
