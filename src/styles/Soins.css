@@ -78,6 +78,11 @@
   .soins-photo {
     aspect-ratio: 16 / 9;
   }
+
+  /* Garde le bas de la photo (les mains sur le dos) */
+  .soins-photo--bas .photo {
+    object-position: center bottom;
+  }
 }
 
 .soins-actions {
