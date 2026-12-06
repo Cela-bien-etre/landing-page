@@ -8,7 +8,8 @@ import Ornement from './ui/Ornement.astro';
 const t = useTranslations(getLang(Astro.currentLocale));
 
 const formules = [
-  { href: '#soins', image: images.formuleDomicile, label: t.formules.domicile },
+  // cadrageMobile : partie de la photo gardée sur mobile, où la carte devient horizontale
+  { href: '#soins', image: images.formuleDomicile, label: t.formules.domicile, cadrageMobile: 'bas' },
   { href: '#jeune', image: images.formuleJeune, label: t.formules.jeune },
   { href: '#retraites', image: images.formuleYoga, label: t.formules.yoga },
 ];
@@ -21,7 +22,7 @@ const formules = [
     <div class="formules-grid">
       {
         formules.map((f) => (
-          <a href={f.href} class="formule-card">
+          <a href={f.href} class:list={['formule-card', f.cadrageMobile && `formule-card--${f.cadrageMobile}`]}>
             <Photo src={f.image} alt="" width={600} />
             <span class="formule-label">{f.label}</span>
           </a>

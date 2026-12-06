@@ -94,13 +94,14 @@ export function cld(
 }
 
 /**
- * Photo du hero en deux versions : paysage pour desktop, recadrage vertical
- * centré sur le visage (g_auto) pour mobile. Partagées par Hero.astro et le préchargement.
+ * Photo du hero en deux tailles, sans recadrage : la photo entière est affichée
+ * aussi sur mobile (demande de la cliente), simplement moins lourde.
+ * Partagées par Hero.astro et le préchargement.
  */
 export const heroImages = images.hero
   ? {
       desktop: cld(images.hero, 1920),
-      mobile: cld(images.hero, 900, { height: 1600 }),
+      mobile: cld(images.hero, 1200),
     }
   : null;
 

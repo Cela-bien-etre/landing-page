@@ -106,10 +106,13 @@
   color: var(--color-text);
 }
 
-/* Sur écran étroit : version verticale recadrée sur le visage par Cloudinary (plus légère).
+/* Sur écran étroit : la photo entière, comme sur desktop, sans recadrage (demande de la cliente).
+   Elle occupe toute la largeur, centrée ; le fond brun complète au-dessus et en dessous.
    Le point de bascule (800px) doit rester aligné avec HERO_MOBILE_MAX dans images.ts. */
 @media (max-width: 800px) {
   #hero {
     background-image: linear-gradient(var(--color-overlay), var(--color-overlay)), var(--hero-bg-mobile);
+    background-size: cover, 100% auto;
+    background-repeat: no-repeat;
   }
 }

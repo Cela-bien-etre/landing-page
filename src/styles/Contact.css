@@ -40,6 +40,12 @@
   flex-direction: column;
 }
 
+/* display: flex l'emporte sur l'attribut hidden : sans cette règle, le formulaire
+   (et son « Envoi en cours… ») restait affiché après un envoi réussi. */
+.contact-form[hidden] {
+  display: none;
+}
+
 .form-group {
   display: flex;
   flex-direction: column;

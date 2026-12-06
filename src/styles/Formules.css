@@ -57,4 +57,9 @@
   .formule-card {
     aspect-ratio: 16 / 9;
   }
+
+  /* Garde le bas de la photo (les mains pour le massage à domicile) */
+  .formule-card--bas .photo {
+    object-position: center bottom;
+  }
 }

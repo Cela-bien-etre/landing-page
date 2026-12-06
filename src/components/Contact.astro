@@ -218,6 +218,8 @@ const statusLabels = c.status;
           body,
         });
         if (!response.ok) throw new Error('HTTP ' + response.status);
+        setStatus('');
+        form.reset();
         form.hidden = true;
         success.hidden = false;
         success.focus();
