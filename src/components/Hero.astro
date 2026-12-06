@@ -11,6 +11,9 @@ const t = useTranslations(lang);
 const heroStyle = heroImages
   ? `--hero-bg: url(${heroImages.desktop}); --hero-bg-mobile: url(${heroImages.mobile})`
   : '--hero-bg: none; --hero-bg-mobile: none';
+
+// Motif rond du hero : version blanche si elle est renseignée, sinon le motif doré
+const heroOrnement = images.ornementWhite || images.ornement;
 ---
 
 <header id="hero" style={heroStyle}>
@@ -29,7 +32,7 @@ const heroStyle = heroImages
   <LangSwitch page="home" tone="light" class="hero-lang" />
 
   <div class="hero-content">
-    {images.ornement && <img src={cld(images.ornement, 140)} alt="" aria-hidden="true" class="hero-ornement" />}
+    {heroOrnement && <img src={cld(heroOrnement, 140)} alt="" aria-hidden="true" class="hero-ornement" />}
     <h1>{t.hero.title} <span class="hero-lieu">{fill(t.hero.location, { city: site.city })}</span></h1>
     <p class="hero-soins">{t.hero.soins}</p>
     <span class="hero-separator" aria-hidden="true"></span>

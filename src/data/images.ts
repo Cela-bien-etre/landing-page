@@ -8,13 +8,16 @@ export const images = {
   // Petit motif rond doré décoratif
   ornement:
     "https://res.cloudinary.com/mlx0vnmw/image/upload/v1794944995/Boule-fond-transparent.png",
+  // Variante blanche du motif rond, utilisée dans le hero (sinon le motif doré est utilisé)
+  ornementWhite:
+    "https://res.cloudinary.com/mlx0vnmw/image/upload/v1796555846/boule_blanche_transparente.png",
 
   // 1. Hero : photo de fond (Céline)
   hero: "https://res.cloudinary.com/mlx0vnmw/image/upload/v1793541602/DSC_0310.jpg",
 
   // 2. Qui suis-je : portrait avec les fleurs
   portrait:
-    "https://res.cloudinary.com/mlx0vnmw/image/upload/v1793542471/Untitled_Design.png",
+    "https://res.cloudinary.com/mlx0vnmw/image/upload/v1796556337/profil.png",
 
   // 4. Vous pouvez faire appel à moi
   formuleDomicile:
