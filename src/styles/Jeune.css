@@ -117,9 +117,11 @@
     margin-bottom: 4rem;
   }
 
+  /* Collages Canva en entier (4:5, leur format d'origine) : en 4:3, le haut et le bas
+     des photos étaient coupés (notamment les mains) */
   .jeune-collage,
   .jeune-collage--center {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 4 / 5;
   }
 
   .zones-grid,

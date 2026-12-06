@@ -107,12 +107,23 @@
 }
 
 /* Sur écran étroit : la photo entière, comme sur desktop, sans recadrage (demande de la cliente).
-   Elle occupe toute la largeur, centrée ; le fond brun complète au-dessus et en dessous.
+   Elle est posée sur le bloc de texte (et non sur tout le hero) pour être centrée sur le texte,
+   en pleine largeur ; le fond brun complète au-dessus et en dessous.
    Le point de bascule (800px) doit rester aligné avec HERO_MOBILE_MAX dans images.ts. */
 @media (max-width: 800px) {
   #hero {
+    background-image: linear-gradient(var(--color-overlay), var(--color-overlay));
+  }
+
+  .hero-content {
+    /* Compense le padding latéral du hero pour que la photo touche les bords de l'écran */
+    margin-inline: -1rem;
+    padding-inline: 1rem;
     background-image: linear-gradient(var(--color-overlay), var(--color-overlay)), var(--hero-bg-mobile);
-    background-size: cover, 100% auto;
+    /* Le voile ne couvre que la photo (ratio 3:2 → hauteur ≈ 66,2 % de la largeur) :
+       le fond brun garde déjà le voile du hero */
+    background-size: 100% 66.2vw, 100% auto;
+    background-position: center;
     background-repeat: no-repeat;
   }
 }
